@@ -28,7 +28,7 @@ jobs:
 
       - name: Vault holen
         run: |
-          git clone --depth 1 https://github.com/theharmy/plato.git /tmp/vault
+          git clone --depth 1 https://github.com/theharmy/plato-vault.git /tmp/vault
           rsync -a --delete \
             --exclude '.git' --exclude '.obsidian' --exclude '*.yml' --exclude '*.py' \
             /tmp/vault/ content/
